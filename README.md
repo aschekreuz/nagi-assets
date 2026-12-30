@@ -2,21 +2,24 @@
 
 Шрифты, иконки, логотипы и маскот [темы Nagi для Shikimori](https://aschekreuz.github.io/nagi/).
 
-## Интерактивный предпросмотр
+[Примерить восемь шрифтов и три набора иконок](https://aschekreuz.github.io/nagi/assets.html?v=2.22.0) · [Открыть комплект Matsuri](https://aschekreuz.github.io/nagi/matsuri.html?v=2.22.0)
 
-Откройте каталог в браузере. Устанавливать шрифты не нужно.
+## Yomi · Ночная процессия
 
-- [Все шрифты и иконки](https://aschekreuz.github.io/nagi/assets.html) — сравните свой текст в шести гарнитурах, меняйте насыщенность, переключайте фон и наборы Shio и Matsuri. Нажмите на иконку, чтобы сохранить SVG.
-- [Комплект Matsuri](https://aschekreuz.github.io/nagi/matsuri.html) — примерьте Mochi и Raijin с 81 иконкой Matsuri. Для каждого шрифта можно подобрать свою насыщенность.
+В Yomi персонажам достались маски кицунэ, пользователям — соломенные шляпы, а на закладки сели бабочки. Для заголовков подойдёт Fude с тонкими следами кисти на концах штрихов. Для обычного текста и счётчиков есть Kairo со срезанными углами и ровными цифрами.
 
-Для работы без интернета сохраните страницу в формате HTML и откройте её в браузере. [Исходные HTML-файлы](previews/) также доступны в репозитории.
+![Fude, Kairo и иконки Yomi](previews/Fude-Kairo.png)
 
-![Mochi, Raijin и иконки Matsuri](previews/Mochi-Raijin.png)
+В каталоге введите свой ник, выберите насыщенность и переключите фон. Поиск по значкам понимает названия файлов и отсылки. Попробуйте ввести «Umineko» или «цикада». Нажмите на значок, чтобы сохранить SVG.
 
-## Изображения
+Чтобы пользоваться каталогом без интернета, скачайте [Nagi-Assets.html](previews/Nagi-Assets.html) кнопкой **Download raw file** на GitHub и откройте сохранённый файл в браузере. Шрифты и иконки встроены.
 
-[Все иконки Matsuri](previews/Matsuri.png) · [Шесть обновлённых иконок на прозрачном фоне](previews/matsuri/) · [Мобильный профиль с четырьмя друзьями](previews/Profile-mobile.png)
+## Предпросмотр
 
-## Файлы для темы
+| Комплект | Все 90 иконок | Шрифты | Профиль |
+| --- | --- | --- | --- |
+| Yomi | [Лист Yomi](previews/Yomi.png) | [Fude и Kairo](previews/Fude-Kairo.png) | [На телефоне](previews/Profile-Yomi.png) |
+| Matsuri | [Лист Matsuri](previews/Matsuri.png) | [Mochi и Raijin](previews/Mochi-Raijin.png) | [На телефоне](previews/Profile-mobile.png) |
+| Shio | [Лист Shio](previews/Shio.png) | [Sora, Kaku, Nami и Tsuki](fonts/preview.svg) | — |
 
 [Шрифты в TTF и WOFF2](fonts/) · [Иконки и спрайты SVG](icons/) · [Логотипы](logos/) · [Маскот](mascot/)

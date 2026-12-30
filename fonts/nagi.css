@@ -40,3 +40,17 @@
   font-display: swap;
   src: url("./woff2/nagi-raijin.woff2") format("woff2");
 }
+@font-face {
+  font-family: "Nagi Kairo";
+  font-style: normal;
+  font-weight: 350 800;
+  font-display: swap;
+  src: url("./woff2/nagi-kairo.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Nagi Fude";
+  font-style: normal;
+  font-weight: 350 800;
+  font-display: swap;
+  src: url("./woff2/nagi-fude.woff2") format("woff2");
+}
