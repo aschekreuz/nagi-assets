@@ -1,0 +1,28 @@
+@font-face {
+  font-family: "Nagi Sora";
+  font-style: normal;
+  font-weight: 350 800;
+  font-display: swap;
+  src: url("./woff2/nagi-sora.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Nagi Kaku";
+  font-style: normal;
+  font-weight: 350 800;
+  font-display: swap;
+  src: url("./woff2/nagi-kaku.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Nagi Nami";
+  font-style: normal;
+  font-weight: 350 800;
+  font-display: swap;
+  src: url("./woff2/nagi-nami.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Nagi Tsuki";
+  font-style: normal;
+  font-weight: 350 800;
+  font-display: swap;
+  src: url("./woff2/nagi-tsuki.woff2") format("woff2");
+}
