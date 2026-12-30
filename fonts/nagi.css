@@ -26,3 +26,17 @@
   font-display: swap;
   src: url("./woff2/nagi-tsuki.woff2") format("woff2");
 }
+@font-face {
+  font-family: "Nagi Mochi";
+  font-style: normal;
+  font-weight: 350 800;
+  font-display: swap;
+  src: url("./woff2/nagi-mochi.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Nagi Raijin";
+  font-style: normal;
+  font-weight: 350 800;
+  font-display: swap;
+  src: url("./woff2/nagi-raijin.woff2") format("woff2");
+}
