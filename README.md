@@ -4,10 +4,12 @@
 
 ## Интерактивный предпросмотр
 
-Скачайте HTML-файл и откройте его в браузере. Оба каталога работают без интернета и без установки шрифтов.
+Откройте каталог в браузере. Устанавливать шрифты не нужно.
 
-- [Nagi-Assets.html](https://github.com/aschekreuz/nagi-assets/raw/refs/heads/main/previews/Nagi-Assets.html) — сравните свой текст в шести гарнитурах, меняйте насыщенность, переключайте фон и наборы Shio и Matsuri. Нажмите на иконку, чтобы сохранить SVG.
-- [Nagi-Matsuri-1.1.html](https://github.com/aschekreuz/nagi-assets/raw/refs/heads/main/previews/Nagi-Matsuri-1.1.html) — примерьте Mochi и Raijin с 81 иконкой Matsuri. Для каждого шрифта можно подобрать свою насыщенность.
+- [Все шрифты и иконки](https://aschekreuz.github.io/nagi/assets.html) — сравните свой текст в шести гарнитурах, меняйте насыщенность, переключайте фон и наборы Shio и Matsuri. Нажмите на иконку, чтобы сохранить SVG.
+- [Комплект Matsuri](https://aschekreuz.github.io/nagi/matsuri.html) — примерьте Mochi и Raijin с 81 иконкой Matsuri. Для каждого шрифта можно подобрать свою насыщенность.
+
+Для работы без интернета сохраните страницу в формате HTML и откройте её в браузере. [Исходные HTML-файлы](previews/) также доступны в репозитории.
 
 ![Mochi, Raijin и иконки Matsuri](previews/Mochi-Raijin.png)
 
