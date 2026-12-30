@@ -6,6 +6,10 @@
 
 ## Обложки
 
+[Город и сеть · четыре SVG для предпросмотра Nagi 2.24.0](covers/urban/)
+
+![Город и сеть](previews/Nagi-Urban.png)
+
 [Четыре натюрморта Nagi](covers/) · [Открыть сборщик](https://aschekreuz.github.io/nagi/?v=2.23.0)
 
 ![Обложки Nagi](previews/Nagi-Still-Life.png)
