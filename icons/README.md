@@ -2,7 +2,7 @@
 
 81 иконка на сетке 24 × 24. В меню распускается сакура, в лупе прячется след лапки, в разделе достижений сидит дарума. Иконка шрифта повторяет хирагану あ. Для контраста на тёмном и светлом фоне детали вырезаны из силуэтов.
 
-[Отдельные SVG](matsuri/) · [Спрайт](matsuri.svg)
+[Отдельные SVG](matsuri/) · [Спрайт](matsuri.svg) · [Обзор в PNG](../previews/Matsuri.png) · [Скачать HTML для сравнения Matsuri и Shio](https://github.com/aschekreuz/nagi-assets/raw/refs/heads/main/previews/Nagi-Assets.html)
 
 ![Иконки Matsuri](matsuri-preview.svg)
 
