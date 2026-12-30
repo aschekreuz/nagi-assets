@@ -9,7 +9,7 @@
 | Гарнитура | Рисунок | Установка | Для сайта |
 | --- | --- | --- | --- |
 | Mochi | Мягкие окончания штрихов, сердечки вместо точек и рукописная «т» | [TTF](ttf/Nagi-Mochi.ttf) | [WOFF2](woff2/nagi-mochi.woff2) |
-| Raijin | Наклонный заголовочный шрифт с ломаной диагональю «И» и восклицательным знаком в форме молнии | [TTF](ttf/Nagi-Raijin.ttf) | [WOFF2](woff2/nagi-raijin.woff2) |
+| Raijin | Наклонный заголовочный шрифт с цельными угловатыми контурами и восклицательным знаком в форме молнии | [TTF](ttf/Nagi-Raijin.ttf) | [WOFF2](woff2/nagi-raijin.woff2) |
 | Sora | Округлые формы, открытые просветы и слегка наклонная перекладина «е» | [TTF](ttf/Nagi-Sora.ttf) | [WOFF2](woff2/nagi-sora.woff2) |
 | Kaku | Мягкие прямоугольники, срезы штрихов, одноэтажная «а» и перечёркнутый ноль | [TTF](ttf/Nagi-Kaku.ttf) | [WOFF2](woff2/nagi-kaku.woff2) |
 | Nami | Мягкий гротеск с волнообразной перекладиной «А» | [TTF](ttf/Nagi-Nami.ttf) | [WOFF2](woff2/nagi-nami.woff2) |
@@ -29,7 +29,7 @@ h1, h2 { font: 610 32px/1.2 "Nagi Kaku", system-ui, sans-serif; }
 
 ## Исходники
 
-Контуры, метрики, кернинг и сборка вариативных начертаний находятся в [typefaces.py](source/typefaces.py). Рисунок Mochi и Raijin задаёт [festival.py](source/festival.py). Скрипт не читает установленные шрифты. Для повторной сборки запустите команды из каталога `fonts` в Python 3.12.
+Контуры, метрики, кернинг и сборка вариативных начертаний находятся в [typefaces.py](source/typefaces.py). Штрихи Mochi и диакритика обеих гарнитур описаны в [festival.py](source/festival.py). Для Raijin 1.100 используются [цельные контуры](source/raijin.py). Скрипт не читает установленные шрифты. Для повторной сборки запустите команды из каталога `fonts` в Python 3.12.
 
 ```sh
 python3 -m pip install 'fonttools[woff]==4.61.1'
