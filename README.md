@@ -1,35 +1,27 @@
 # Nagi Assets
 
-Шрифты, иконки, логотипы и маскот [темы Nagi для Shikimori](https://aschekreuz.github.io/nagi/).
+Графика и шрифты [темы Nagi для Shikimori](https://aschekreuz.github.io/nagi/). Здесь можно примерить шрифты на своём тексте, найти значок по имени и забрать SVG. В каталоге собраны 8 гарнитур и 270 иконок.
 
-[Примерить восемь шрифтов и три набора иконок](https://aschekreuz.github.io/nagi/assets.html?v=2.22.0) · [Открыть комплект Matsuri](https://aschekreuz.github.io/nagi/matsuri.html?v=2.22.0)
+[Скачать Nagi-Assets.html](https://github.com/aschekreuz/nagi-assets/raw/refs/heads/main/previews/Nagi-Assets.html) · [Обложки](covers/) · [Иконки](icons/) · [Шрифты](fonts/) · [Логотипы](logos/) · [Маскот](mascot/)
 
-## Обложки
+Откройте скачанный HTML в браузере. Введите ник или фразу, выберите насыщенность и переключите фон. Во вкладке иконок нажмите на нужный знак, чтобы сохранить его. Каталог работает без интернета.
 
-[Город и сеть · четыре SVG для предпросмотра Nagi 2.24.0](covers/urban/)
+## Город и сеть
 
-![Город и сеть](previews/Nagi-Urban.png)
+![Ночной эфир, Нэко-сеть, Линия ночи и Кои](previews/Nagi-Urban.png)
 
-[Четыре натюрморта Nagi](covers/) · [Открыть сборщик](https://aschekreuz.github.io/nagi/?v=2.23.0)
+[Векторные обложки и их анимации](covers/urban/) · [Все образцы](previews/)
 
-![Обложки Nagi](previews/Nagi-Still-Life.png)
+## Наборы иконок
 
-## Yomi · Ночная процессия
+Все три набора используют сетку 24 × 24 и одинаковые имена файлов. В каждом по 90 значков. Снимки профиля показывают предварительную сборку, поэтому опубликованный сборщик может выглядеть иначе.
 
-В Yomi персонажам достались маски кицунэ, пользователям — соломенные шляпы, а на закладки сели бабочки. Для заголовков подойдёт Fude с тонкими следами кисти на концах штрихов. Для обычного текста и счётчиков есть Kairo со срезанными углами и ровными цифрами.
+| Набор | Детали | На телефоне |
+| --- | --- | --- |
+| [Shio](previews/Shio.png) | Волны, полумесяцы и жемчужины. Просветы в силуэтах пропускают фон карточки. | [Кои](previews/Profile-Shio.png) |
+| [Yomi](previews/Yomi.png) | Угловатые мазки туши, маска они, синоби и блуждающие огни. | [Нэко-сеть](previews/Profile-Yomi.png) |
+| [Matsuri](previews/Matsuri.png) | Цветы сакуры, бумажные фонарики и следы лап. | [Ночной эфир](previews/Profile-mobile.png) |
 
-![Fude, Kairo и иконки Yomi](previews/Fude-Kairo.png)
+## Шрифты
 
-В каталоге введите свой ник, выберите насыщенность и переключите фон. Поиск по значкам понимает названия файлов и отсылки. Попробуйте ввести «Umineko» или «цикада». Нажмите на значок, чтобы сохранить SVG.
-
-Чтобы пользоваться каталогом без интернета, скачайте [Nagi-Assets.html](previews/Nagi-Assets.html) кнопкой **Download raw file** на GitHub и откройте сохранённый файл в браузере. Шрифты и иконки встроены.
-
-## Предпросмотр
-
-| Комплект | Все 90 иконок | Шрифты | Профиль |
-| --- | --- | --- | --- |
-| Yomi | [Лист Yomi](previews/Yomi.png) | [Fude и Kairo](previews/Fude-Kairo.png) | [На телефоне](previews/Profile-Yomi.png) |
-| Matsuri | [Лист Matsuri](previews/Matsuri.png) | [Mochi и Raijin](previews/Mochi-Raijin.png) | [На телефоне](previews/Profile-mobile.png) |
-| Shio | [Лист Shio](previews/Shio.png) | [Sora, Kaku, Nami и Tsuki](fonts/preview.svg) | — |
-
-[Шрифты в TTF и WOFF2](fonts/) · [Иконки и спрайты SVG](icons/) · [Логотипы](logos/) · [Маскот](mascot/)
+[Образцы восьми гарнитур и исходники](fonts/) · [TTF](fonts/ttf/) · [WOFF2](fonts/woff2/)

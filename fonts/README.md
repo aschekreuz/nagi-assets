@@ -2,7 +2,7 @@
 
 Восемь вариативных гарнитур Nagi с кириллицей и латиницей. Ось насыщенности `wght` охватывает диапазон 350–800. У всех цифр внутри гарнитуры одинаковая ширина. Для строчной «а» и латинской «a» есть второй рисунок в наборе `ss01`.
 
-[Сравнить восемь шрифтов на своём тексте](https://aschekreuz.github.io/nagi/assets.html?v=2.22.0) · [Образец Mochi и Raijin в PNG](../previews/Mochi-Raijin.png)
+[Сравнить восемь шрифтов на своём тексте](../previews/Nagi-Assets.html) · [Образец Mochi и Raijin в PNG](../previews/Mochi-Raijin.png)
 
 ![Fude и Kairo](yomi.svg)
 
