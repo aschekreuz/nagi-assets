@@ -5,6 +5,7 @@
 | Набор | Отдельные SVG | Спрайт | Все значки |
 | --- | --- | --- | --- |
 | Shio | [shio](shio/) | [shio.svg](shio.svg) | [Лист Shio](preview.svg) |
+| Kiriko | [kiriko](kiriko/) | [kiriko.svg](kiriko.svg) | [Лист Kiriko](kiriko-preview.svg) |
 | Yomi | [yomi](yomi/) | [yomi.svg](yomi.svg) | [Лист Yomi](yomi-preview.svg) |
 | Matsuri | [matsuri](matsuri/) | [matsuri.svg](matsuri.svg) | [Лист Matsuri](matsuri-preview.svg) |
 
@@ -15,6 +16,12 @@
 В сердце и облачке комментария виден гребень волны. В лупе, закладке и щите высечены полумесяцы. Точки на стрелках повторяют форму жемчужины.
 
 ![Shio](preview.svg)
+
+## Kiriko
+
+Узоры японского гранёного стекла подсказали форму срезов. Сквозные прорези отделяют складки веера и перекладины тории, а полупрозрачные грани подхватывают цвет темы.
+
+![Kiriko](kiriko-preview.svg)
 
 ## Yomi
 

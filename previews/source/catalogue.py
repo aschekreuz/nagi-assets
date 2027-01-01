@@ -6,14 +6,29 @@ import json
 
 root = Path(__file__).resolve().parents[2]
 dest = root / "previews/Nagi-Assets.html"
-families = ["Fude", "Kairo", "Raijin", "Mochi", "Kaku", "Sora", "Tsuki", "Nami"]
+families = {
+    "Sora": "Нейтральный", "Nami": "Нейтральный",
+    "Kaku": "Геометрический", "Kairo": "Геометрический",
+    "Mochi": "Рукописный", "Fude": "Рукописный",
+    "Tsuki": "С засечками", "Raijin": "Акцентный",
+}
+uses = {
+    "Навигация": "shiki-gate home grid search panel list sort compare swipe back arrow-up chevron-right chevron-left chevron-up chevron-down external login logout more",
+    "Библиотека": "screen book bookmark play pause repeat check close plus minus heart star sparkles clock history chart calendar award archive",
+    "Общение": "user users add-user remove-user profile character bell chat mail reply quote flag shield ban eye eye-off smile info help settings sliders",
+    "Редактор": "pencil trash pin file file-image image link upload download undo redo code code-block spoiler spoiler-block font bold italic underline strike color heading",
+    "Сообщество": "club collection novel critique article forum contest ranking tierlist",
+}
+by_name = {key: title for title, items in uses.items() for key in items.split()}
+
 icons = {
     name: {
         p.stem: p.read_text().strip() for p in sorted((root / "icons" / name.lower()).glob("*.svg"))
     }
-    for name in ["Yomi", "Matsuri", "Shio"]
+    for name in ["Yomi", "Matsuri", "Shio", "Kiriko"]
 }
 assert all(len(s) == 90 and s.keys() == icons["Yomi"].keys() for s in icons.values())
+assert icons['Kiriko'].keys() == by_name.keys()
 styles = []
 for n in families:
     filename = f"nagi-{n.lower()}.woff2"
@@ -30,7 +45,7 @@ for n in families:
 
 
 def card(n):
-    return f"""<article class="face"><b>Nagi {n}</b>
+    return f"""<article class="face"><b>Nagi {n}</b> <small>{families[n]}</small>
     <div style="font-family:{n};font-weight:var(--wt,550)">
     <div class="line">Луна над Киото</div><div class="numbers">Nagi · Аа Ёё Йй · 0123456789</div>
     </div></article>"""
@@ -93,6 +108,12 @@ input[type=range]{width:clamp(92px,17vw,148px)}
 output{font-variant-numeric:tabular-nums;min-width:3ch}
 #faces{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}
 .face{padding:18px 20px;background:var(--card);border-radius:15px}
+.face small{color:var(--dim);margin-left:7px;font:12px system-ui}
+.kinds{display:flex;flex-wrap:wrap;gap:12px 28px;margin:12px 0 16px}
+.kinds small{color:var(--dim);display:block;margin-bottom:6px}
+.icon-filters{display:flex;gap:8px;flex-wrap:wrap}
+.icon-filters input[type=search]{flex:1 1 200px}
+.icon-filters select{padding:10px 12px;color:inherit;background:var(--card);border-radius:10px;border:none;font:14px system-ui}
 .face b{color:var(--accent);font:600 14px system-ui}
 .face:nth-child(even) b{color:var(--gold)}
 .line{margin:10px 0 6px;font-size:clamp(26px,3.45vw,42px);line-height:1.35;overflow-wrap:anywhere;padding-right:.12em}
@@ -122,7 +143,7 @@ li svg{width:30px;color:var(--accent);flex:none}li small{display:block;color:var
 <div class="tools"><a href="#fonts">Шрифты</a><a href="#sets">Иконки</a><button id="theme">Светлый фон</button></div></header>
 <noscript>Для примерки откройте страницу в браузере с включённым JavaScript.</noscript>
 <p id="font-error" hidden role="alert"></p>
-<section class="hero" id="yomi"><div class="label">Yomi &nbsp; / &nbsp; よみ</div><h1>Ночная процессия</h1><p>Кисть Fude, шрифт Kairo и 90 иконок Yomi</p>
+<section class="hero" id="yomi"><div class="label">Yomi &nbsp; / &nbsp; よみ</div><h1>Ночная процессия</h1><p>Восемь шрифтов и четыре набора иконок Nagi</p>
 <svg class="art" aria-hidden="true" viewBox="0 0 460 260" fill="none">
 <g stroke="currentColor" stroke-width=".75" opacity=".52"><circle cx="257" cy="130" r="128"/><circle cx="257" cy="130" r="140"/><path d="M55 210Q155 140 470 24M27 239Q185 129 457 96M3 222Q195 108 439 55"/></g>
 <circle cx="257" cy="130" r="110" fill="currentColor"/>
@@ -138,16 +159,24 @@ li svg{width:30px;color:var(--accent);flex:none}li small{display:block;color:var
 <section id="faces">"""
     + "".join(card(n) for n in families)
     + """</section>
-<nav id="sets"><h2>Иконки</h2><div class="tools"><button aria-pressed="true" data-set="Yomi">Yomi</button><button aria-pressed="false" data-set="Matsuri">Matsuri</button><button aria-pressed="false" data-set="Shio">Shio</button>
-<label>Размер <input type="range" id="size" min="14" max="54" value="32"><output>32</output></label></div></nav>
+<nav id="sets"><h2>Иконки</h2><label>Размер <input type="range" id="size" min="14" max="54" value="32"><output>32</output></label></nav>
+<div class="kinds">
+<div><small>Сдержанные</small><button aria-pressed="false" data-set="Shio">Shio</button> <button aria-pressed="false" data-set="Kiriko">Kiriko</button></div>
+<div><small>Сюжетные</small><button aria-pressed="false" data-set="Matsuri">Matsuri</button> <button aria-pressed="true" data-set="Yomi">Yomi</button></div>
+</div>
 <details><summary>Отсылки в Yomi</summary><ul>"""
     + "".join(story(key) for key in motifs)
     + """</ul></details>
-<input type="search" id="filter" placeholder="Поиск по имени или отсылке" aria-label="Поиск иконок">
+<div class="icon-filters"><select id="use" aria-label="Назначение"><option value="">Все категории</option>"""
+    + "".join(f'<option>{group}</option>' for group in uses)
+    + """</select><input type="search" id="filter" placeholder="Поиск по имени или отсылке" aria-label="Поиск иконок"></div>
 <p id="hint" aria-live="polite"></p><section id="icons"></section>
 <script>
 const sets="""
     + json.dumps(icons, ensure_ascii=False)
+    + """
+const roles="""
+    + json.dumps(by_name, ensure_ascii=False)
     + """
 const notes="""
     + json.dumps(motifs, ensure_ascii=False)
@@ -166,6 +195,7 @@ function show(){
  const needle=q('#filter').value.trim().toLowerCase()
  q('details').hidden=current!=='Yomi'
  for(const [key,svg] of Object.entries(sets[current])){
+   if(q('#use').value && roles[key]!==q('#use').value)continue
    const note=current==='Yomi'&&notes[key]?notes[key].join(' · '):''
    if(!(key+' '+note).toLowerCase().includes(needle))continue
    const a=document.createElement('a')
@@ -177,10 +207,11 @@ function show(){
 }
 document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>{
  current=b.dataset.set
+ q('#filter').value=''
  document.querySelectorAll('[data-set]').forEach(el=>el.setAttribute('aria-pressed',el===b))
  show()
 })
-q('#filter').oninput=show;show()
+q('#use').onchange=show;q('#filter').oninput=show;show()
 if(document.fonts){
  const warn=q('#font-error')
  for(const face of document.fonts)face.load().catch(()=>{

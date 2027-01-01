@@ -1,15 +1,16 @@
 # Предпросмотр Nagi
 
-[Скачайте Nagi-Assets.html](Nagi-Assets.html) кнопкой **Download raw file** и откройте файл в браузере. Шрифты и иконки встроены в страницу. Поиск понимает имена файлов и мотивы Yomi. Попробуйте «синоби», «они» или «цикада».
+[Открыть каталог](https://aschekreuz.github.io/nagi/assets.html) · [Скачать Nagi-Assets.html](https://github.com/aschekreuz/nagi-assets/raw/refs/heads/main/previews/Nagi-Assets.html)
 
-| Набор | Иконки | Пример профиля | Шрифты |
-| --- | --- | --- | --- |
-| Shio | [90 значков](Shio.png) | [Кои](Profile-Shio.png) | [Sora, Kaku, Nami, Tsuki](../fonts/preview.svg) |
-| Yomi | [90 значков](Yomi.png) | [Нэко-сеть](Profile-Yomi.png) | [Fude и Kairo](Fude-Kairo.png) |
-| Matsuri | [90 значков](Matsuri.png) | [Ночной эфир](Profile-mobile.png) | [Mochi и Raijin](Mochi-Raijin.png) |
+Шрифты и иконки встроены в HTML. Откройте файл в браузере, чтобы примерить шрифты или сохранить SVG. Можно отфильтровать знаки по назначению, менять их размер, искать по имени и мотивам Yomi. Попробуйте «синоби», «они» или «цикада».
 
-[Обложки «Город и сеть»](Nagi-Urban.png) · [Исходник автономного каталога](source/catalogue.py)
+## Иконки
 
-## Архив
+- Сдержанные · [Shio](Shio.png) и [Kiriko](Kiriko.png)
+- Сюжетные · [Matsuri](Matsuri.png) и [Yomi](Yomi.png)
 
-[Натюрморты](Nagi-Still-Life.png), [ранний каталог Matsuri](Nagi-Matsuri-1.1.html) и [образцы отдельных знаков](matsuri/) сохранены для старых ссылок.
+## Шрифты
+
+[Sora, Kaku, Nami, Tsuki](../fonts/preview.svg) · [Fude и Kairo](Fude-Kairo.png) · [Mochi и Raijin](Mochi-Raijin.png)
+
+[Исходник автономного каталога](source/catalogue.py)

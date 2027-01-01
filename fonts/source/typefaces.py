@@ -264,7 +264,7 @@ class Design:
             stroke(left, 0, m - (0 if D else V * 0.16), tip, d * 0.95)
             stroke(m + (0.24 * V if D else 0.13 * V), tip, right, 0, V * 0.96)
             if bar:
-                # A shallow wave, like the horizon in the cover artwork.
+                # A shallow wave.
                 z = Y * 0.32
                 x = left + (m - left) * 0.31
                 r = right - (right - m) * 0.31
