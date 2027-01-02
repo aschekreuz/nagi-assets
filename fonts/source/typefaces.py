@@ -1524,6 +1524,7 @@ class QuietDesign(Design):
             save(ch, w)
         # K and Ж use two straight, splayed strokes meeting a short tongue.
         for chars, y, w, z in [
+            *([("k", X, 546, 0.94 * v)] if q else []),
             ("КK", H, 657, v),
             ("к", X, 550, 0.94 * v),
             ("Ж", H, 1020, 0.93 * v),
@@ -1532,7 +1533,7 @@ class QuietDesign(Design):
             twin = chars in ("Ж", "ж")
             left = (w - z) * 0.5 if twin else 60
             a = left + z - 4
-            p = a + (w - a) * (0.24 if q else 0.179)
+            p = a + (w - a) * (0.085 if chars == "k" else 0.24 if q else 0.179)
             mid = y * 0.50
             c = z * 0.44
             path(
@@ -1548,7 +1549,11 @@ class QuietDesign(Design):
             )
             if twin:
                 self.shapes += [(hole, [(w - i, j, on) for i, j, on in contour]) for hole, contour in self.shapes]
-            self.stem(left, 0, y, z)
+            # A flat spine and level arm terminals keep K/k upright at small sizes.
+            if q and not twin:
+                box(left, 0, left + z, ASC if chars == "k" else y)
+            else:
+                self.stem(left, 0, y, z)
             save(chars, w)
         # Oblique open mouth versus the vertical cuts on Kaku.
         for chars, y, w, V, T in [("СC", H, 685, v, h), ("сc", X, 550, v * 0.94, h * 0.94), ("G", H, 711, v, h)]:
