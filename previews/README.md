@@ -1,16 +1,9 @@
-# Предпросмотр Nagi
+# Catalogue
 
-[Открыть каталог](https://aschekreuz.github.io/nagi/assets.html) · [Скачать Nagi-Assets.html](https://github.com/aschekreuz/nagi-assets/raw/refs/heads/main/previews/Nagi-Assets.html)
+[Open online](https://aschekreuz.github.io/nagi/assets.html) · [Download the standalone HTML](https://github.com/aschekreuz/nagi-assets/raw/refs/heads/main/previews/Nagi-Assets.html)
 
-Шрифты и иконки встроены в HTML. Откройте файл в браузере, чтобы примерить шрифты или сохранить SVG. Можно отфильтровать знаки по назначению, менять их размер, искать по имени и мотивам Yomi. Попробуйте «синоби», «они» или «цикада».
+The HTML embeds all fonts and SVGs. Open it in a browser to compare weights, test a phrase or save an individual icon. Search Yomi by motif, such as “fox”, “butterfly” or “cicada”.
 
-## Иконки
+[Kiriko](Kiriko.png) · [Shio](Shio.png) · [Matsuri](Matsuri.png) · [Yomi](Yomi.png)
 
-- Сдержанные · [Shio](Shio.png) и [Kiriko](Kiriko.png)
-- Сюжетные · [Matsuri](Matsuri.png) и [Yomi](Yomi.png)
-
-## Шрифты
-
-[Sora, Kaku, Nami, Tsuki](../fonts/preview.svg) · [Fude и Kairo](Fude-Kairo.png) · [Mochi и Raijin](Mochi-Raijin.png)
-
-[Исходник автономного каталога](source/catalogue.py)
+Run `python3 previews/source/catalogue.py` from the repository root after changing fonts or icons.

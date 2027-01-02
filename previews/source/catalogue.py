@@ -7,17 +7,17 @@ import json
 root = Path(__file__).resolve().parents[2]
 dest = root / "previews/Nagi-Assets.html"
 families = {
-    "Sora": "Нейтральный", "Nami": "Нейтральный",
-    "Kaku": "Геометрический", "Kairo": "Геометрический",
-    "Mochi": "Рукописный", "Fude": "Рукописный",
-    "Tsuki": "С засечками", "Raijin": "Акцентный",
+    "Sora": "Neutral", "Nami": "Neutral",
+    "Kaku": "Geometric", "Kairo": "Geometric",
+    "Mochi": "Handwritten", "Fude": "Handwritten",
+    "Tsuki": "Serif", "Raijin": "Display",
 }
 uses = {
-    "Навигация": "shiki-gate home grid search panel list sort compare swipe back arrow-up chevron-right chevron-left chevron-up chevron-down external login logout more",
-    "Библиотека": "screen book bookmark play pause repeat check close plus minus heart star sparkles clock history chart calendar award archive",
-    "Общение": "user users add-user remove-user profile character bell chat mail reply quote flag shield ban eye eye-off smile info help settings sliders",
-    "Редактор": "pencil trash pin file file-image image link upload download undo redo code code-block spoiler spoiler-block font bold italic underline strike color heading",
-    "Сообщество": "club collection novel critique article forum contest ranking tierlist",
+    "Navigation": "shiki-gate home grid search panel list sort compare swipe back arrow-up chevron-right chevron-left chevron-up chevron-down external login logout more",
+    "Library": "screen book bookmark play pause repeat check close plus minus heart star sparkles clock history chart calendar award archive",
+    "Communication": "user users add-user remove-user profile character bell chat mail reply quote flag shield ban eye eye-off smile info help settings sliders",
+    "Editing": "pencil trash pin file file-image image link upload download undo redo code code-block spoiler spoiler-block font bold italic underline strike color heading",
+    "Community": "club collection novel critique article forum contest ranking tierlist",
 }
 by_name = {key: title for title, items in uses.items() for key in items.split()}
 
@@ -47,23 +47,23 @@ for n in families:
 def card(n):
     return f"""<article class="face"><b>Nagi {n}</b> <small>{families[n]}</small>
     <div style="font-family:{n};font-weight:var(--wt,550)">
-    <div class="line">Луна над Киото</div><div class="numbers">Nagi · Аа Ёё Йй · 0123456789</div>
+    <div class="line">Moon over Kyoto</div><div class="numbers">Nagi · Aa Bb Gg · 0123456789</div>
     </div></article>"""
 
 
 motifs = {
-    "user": ("Синоби", "Чёлка и поднятый шарф"),
-    "bookmark": ("Umineko", "Бабочка на закладке"),
-    "spoiler": ("Higurashi", "Силуэт цикады"),
-    "heart": ("Хоси", "Вспышка в сердце"),
-    "sparkles": ("Твоё имя", "Два следа кометы"),
-    "eye": ("Наруто", "Три томоэ в глазу"),
-    "more": ("Унесённые призраками", "Три сажинки"),
-    "book": ("Тетрадь смерти", "Тетрадь с крестом"),
-    "character": ("Они", "Маска с рогами и клыками"),
-    "search": ("Кицунэби", "Лисий огонь в линзе"),
-    "smile": ("Хитодама", "Улыбающийся огонёк"),
-    "grid": ("Мицудомоэ", "Три вихря"),
+    "user": ("Shinobi", "Fringe and raised scarf"),
+    "bookmark": ("Umineko", "Butterfly bookmark"),
+    "spoiler": ("Higurashi", "Cicada silhouette"),
+    "heart": ("Hoshi", "A spark inside a heart"),
+    "sparkles": ("Your Name", "Twin comet trails"),
+    "eye": ("Naruto", "Three tomoe"),
+    "more": ("Spirited Away", "Three soot sprites"),
+    "book": ("Death Note", "Notebook with a cross"),
+    "character": ("Oni", "Horned mask with fangs"),
+    "search": ("Kitsunebi", "Foxfire in the lens"),
+    "smile": ("Hitodama", "Smiling spirit flame"),
+    "grid": ("Mitsudomoe", "Three interlocking swirls"),
 }
 
 
@@ -76,8 +76,8 @@ def story(key):
 
 html = (
     """<!doctype html>
-<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nagi · Шрифты и иконки</title>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nagi · Fonts and icons</title>
 <style>"""
     + "".join(styles)
     + """
@@ -140,10 +140,10 @@ li svg{width:30px;color:var(--accent);flex:none}li small{display:block;color:var
 </style><header><div class="brand">"""
     + icons["Yomi"]["grid"]
     + """ Nagi Assets</div>
-<div class="tools"><a href="#fonts">Шрифты</a><a href="#sets">Иконки</a><button id="theme">Светлый фон</button></div></header>
-<noscript>Для примерки откройте страницу в браузере с включённым JavaScript.</noscript>
+<div class="tools"><a href="#fonts">Fonts</a><a href="#sets">Icons</a><button id="theme">Light mode</button></div></header>
+<noscript>Enable JavaScript to try the fonts and download icons.</noscript>
 <p id="font-error" hidden role="alert"></p>
-<section class="hero" id="yomi"><div class="label">Yomi &nbsp; / &nbsp; よみ</div><h1>Ночная процессия</h1><p>Восемь шрифтов и четыре набора иконок Nagi</p>
+<section class="hero" id="yomi"><div class="label">Yomi &nbsp; / &nbsp; よみ</div><h1>Night parade</h1><p>Eight variable fonts and four icon sets for Nagi</p>
 <svg class="art" aria-hidden="true" viewBox="0 0 460 260" fill="none">
 <g stroke="currentColor" stroke-width=".75" opacity=".52"><circle cx="257" cy="130" r="128"/><circle cx="257" cy="130" r="140"/><path d="M55 210Q155 140 470 24M27 239Q185 129 457 96M3 222Q195 108 439 55"/></g>
 <circle cx="257" cy="130" r="110" fill="currentColor"/>
@@ -154,22 +154,22 @@ li svg{width:30px;color:var(--accent);flex:none}li small{display:block;color:var
 <path fill="currentColor" d="M180 82L222 108 192 112ZM334 82L292 108 322 112ZM257 99L245 122 257 138 269 122ZM200 157L225 177 238 174ZM314 157L289 177 276 174Z"/>
 <path fill="var(--gold)" d="M118 82Q91 57 118 31Q112 50 128 58L130 47Q148 75 120 83Q130 70 119 64ZM376 159Q354 141 378 118Q372 134 386 140L388 132Q400 156 379 159Q389 149 378 143ZM80 134L85 146 80 158 75 146ZM398 63L402 72 398 81 394 72Z"/></svg>
 </section>
-<nav id="fonts"><h2>Шрифты</h2><label>Насыщенность <input type="range" id="weight" min="350" max="800" value="550"><output>550</output></label></nav>
-<input type="text" id="sample" placeholder="Введите имя или фразу для сравнения" maxlength="140" aria-label="Текст для сравнения">
+<nav id="fonts"><h2>Fonts</h2><label>Weight <input type="range" id="weight" min="350" max="800" value="550"><output>550</output></label></nav>
+<input type="text" id="sample" placeholder="Type a name or phrase to compare fonts" maxlength="140" aria-label="Sample text">
 <section id="faces">"""
     + "".join(card(n) for n in families)
     + """</section>
-<nav id="sets"><h2>Иконки</h2><label>Размер <input type="range" id="size" min="14" max="54" value="32"><output>32</output></label></nav>
+<nav id="sets"><h2>Icons</h2><label>Size <input type="range" id="size" min="14" max="54" value="32"><output>32</output></label></nav>
 <div class="kinds">
-<div><small>Сдержанные</small><button aria-pressed="false" data-set="Shio">Shio</button> <button aria-pressed="false" data-set="Kiriko">Kiriko</button></div>
-<div><small>Сюжетные</small><button aria-pressed="false" data-set="Matsuri">Matsuri</button> <button aria-pressed="true" data-set="Yomi">Yomi</button></div>
+<div><small>Minimal</small><button aria-pressed="false" data-set="Shio">Shio</button> <button aria-pressed="false" data-set="Kiriko">Kiriko</button></div>
+<div><small>Illustrative</small><button aria-pressed="false" data-set="Matsuri">Matsuri</button> <button aria-pressed="true" data-set="Yomi">Yomi</button></div>
 </div>
-<details><summary>Отсылки в Yomi</summary><ul>"""
+<details><summary>References in Yomi</summary><ul>"""
     + "".join(story(key) for key in motifs)
     + """</ul></details>
-<div class="icon-filters"><select id="use" aria-label="Назначение"><option value="">Все категории</option>"""
+<div class="icon-filters"><select id="use" aria-label="Filter by use"><option value="">All categories</option>"""
     + "".join(f'<option>{group}</option>' for group in uses)
-    + """</select><input type="search" id="filter" placeholder="Поиск по имени или отсылке" aria-label="Поиск иконок"></div>
+    + """</select><input type="search" id="filter" placeholder="Search by name or reference" aria-label="Find icons"></div>
 <p id="hint" aria-live="polite"></p><section id="icons"></section>
 <script>
 const sets="""
@@ -183,8 +183,8 @@ const notes="""
     + """
 const q=s=>document.querySelector(s)
 let current="Yomi"
-q('#theme').onclick=()=>q('#theme').textContent=document.body.classList.toggle('light')?'Тёмный фон':'Светлый фон'
-q('#sample').oninput=e=>document.querySelectorAll('.line').forEach(el=>el.textContent=e.target.value||'Луна над Киото')
+q('#theme').onclick=()=>q('#theme').textContent=document.body.classList.toggle('light')?'Dark mode':'Light mode'
+q('#sample').oninput=e=>document.querySelectorAll('.line').forEach(el=>el.textContent=e.target.value||'Moon over Kyoto')
 for(const id of ['weight','size'])q('#'+id).oninput=e=>{
  const input=e.target;input.nextElementSibling.value=input.value
  if(id==='weight')q('#faces').style.setProperty('--wt',input.value)
@@ -203,7 +203,7 @@ function show(){
    a.innerHTML=svg+'<small>'+key+'</small>';a.title=note||key
    grid.append(a)
  }
- q('#hint').textContent=grid.childElementCount?current+' · '+grid.childElementCount+' из '+Object.keys(sets[current]).length+'. Нажмите на иконку, чтобы сохранить SVG.':'Совпадений нет. Попробуйте другое название.'
+ q('#hint').textContent=grid.childElementCount?current+' · '+grid.childElementCount+' of '+Object.keys(sets[current]).length+'. Select an icon to save its SVG.':'No matches. Try another name.'
 }
 document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>{
  current=b.dataset.set
@@ -215,7 +215,7 @@ q('#use').onchange=show;q('#filter').oninput=show;show()
 if(document.fonts){
  const warn=q('#font-error')
  for(const face of document.fonts)face.load().catch(()=>{
-  if(warn.hidden)warn.textContent='Проверьте настройки веб-шрифтов. Не удалось загрузить '
+  if(warn.hidden)warn.textContent='Check your web font settings. Could not load '
   warn.hidden=false;warn.textContent+=' '+face.family
  })
 }

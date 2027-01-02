@@ -1,24 +1,26 @@
 # Nagi Assets
 
-В коллекции [Nagi для Shikimori](https://aschekreuz.github.io/nagi/) восемь шрифтов и 360 иконок. Примерьте гарнитуры на своём тексте и сравните знаки в реальном размере.
+Eight variable fonts and four matching icon sets for the [Nagi theme builder](https://aschekreuz.github.io/nagi/).
 
-[Открыть каталог](https://aschekreuz.github.io/nagi/assets.html) · [Скачать автономную версию](https://github.com/aschekreuz/nagi-assets/raw/refs/heads/main/previews/Nagi-Assets.html) · [Все образцы](previews/)
+**[Try the catalogue](https://aschekreuz.github.io/nagi/assets.html)** · [Download the offline catalogue](https://github.com/aschekreuz/nagi-assets/raw/refs/heads/main/previews/Nagi-Assets.html) · [Logos](logos/) · [Mascot](mascot/)
 
-## Иконки
+![Nagi catalogue showing the font tester and Yomi artwork](previews/Catalogue.png)
 
-У всех четырёх наборов общая сетка 24 × 24 и одинаковые имена файлов. Выберите назначение в каталоге или введите имя и нажмите на знак, чтобы скачать SVG.
+## Icons
 
-| Стиль | Набор | Детали |
+Each set covers the same 90 actions on a 24 × 24 grid. Switch styles by changing the folder name. In the catalogue, filter by use or search by name, then select an icon to download its SVG.
+
+| Set | Visual details | Preview |
 | --- | --- | --- |
-| Сдержанный | [Shio](previews/Shio.png) | Волны, полумесяцы и жемчужины |
-| Сдержанный | [Kiriko](previews/Kiriko.png) | Тонкая гравировка, фурин и цветок сливы |
-| Сюжетный | [Matsuri](previews/Matsuri.png) | Сакура, бумажные фонарики и следы лап |
-| Сюжетный | [Yomi](previews/Yomi.png) | Маска они, синоби и блуждающие огни |
+| [Kiriko](icons/kiriko/) | Fine engraved lines, wind chimes and folded collars | [View sheet](previews/Kiriko.png) |
+| [Shio](icons/shio/) | Wave crests and crescent cutouts | [View sheet](previews/Shio.png) |
+| [Matsuri](icons/matsuri/) | Paper lanterns, cherry blossoms and paw prints | [View sheet](previews/Matsuri.png) |
+| [Yomi](icons/yomi/) | Ink silhouettes, masks and folklore | [View sheet](previews/Yomi.png) |
 
-[SVG и спрайты](icons/) · [Логотипы](logos/) · [Маскот](mascot/)
+[SVG sprites and usage](icons/)
 
-## Шрифты
+## Type
 
-Откройте каталог в браузере, введите ник или фразу, выберите насыщенность и переключите фон. Скачанная версия работает без интернета.
+Try the same phrase in all eight families. Adjust the weight from 350 to 800 and switch between light and dark backgrounds. All families support Latin and Russian Cyrillic.
 
-[Гарнитуры и исходники](fonts/) · [TTF](fonts/ttf/) · [WOFF2](fonts/woff2/)
+[Font guide](fonts/) · [Desktop fonts](fonts/ttf/) · [Web fonts](fonts/woff2/)
